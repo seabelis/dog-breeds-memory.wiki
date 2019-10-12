@@ -7,6 +7,6 @@ App is intended to visually communicate the characteristics of various breeds fo
 
 ## Guidelines
 ### Variables Nomenclature Guidelines
-Keep variables non-species-specific. In doing so, app can be extended for use with other types of species, i.e. cats, rabbits, etc.
+Keep variables non-species-specific. By doing so, app can more easily be extended for use with other types of species, i.e. cats, rabbits, etc. 
 ***
 [Initial Planning Docs](https://drive.google.com/file/d/1HD0Fw-ycUO5weBBI30X_mgEwuEwblX4O/view)
